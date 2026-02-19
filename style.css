@@ -78,6 +78,15 @@ body {
   align-items: center;
   gap: 5px;
 }
+.error {
+  text-align: left;
+  margin-left: 20px;
+  font-size: 14px;
+  margin-top: 10px;
+  color: rgba(255, 0, 0, 0.833);
+  display: none;
+}
+
 .weather-icon {
   width: 170px;
   margin-top: 30px;
@@ -117,6 +126,9 @@ body {
     padding: 25px 20px;
     width: 90%;
   }
+  .search input {
+    width: 90%;
+  }
 
   .weather h1 {
     font-size: 60px;
@@ -124,5 +136,11 @@ body {
 
   .weather h2 {
     font-size: 30px;
+  }
+  .col {
+    width: 100%;
+  }
+  p {
+    font-size: medium;
   }
 }
